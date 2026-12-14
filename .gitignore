@@ -1,0 +1,26 @@
+# Local metadata
+.DS_Store
+Thumbs.db
+._*
+
+# Blender backups and caches
+*.[bB][lL][eE][nN][dD][0-9]*
+*.blend@
+*.blend~
+*.blend.tmp
+blendcache_*/
+__pycache__/
+*.pyc
+
+# Video exports
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.[mM][4][vV]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[mM][pP][eE][gG]
+*.[mM][pP][gG]
+*.[mM][tT][sS]
+*.[mM]2[tT][sS]
+*.[wW][mM][vV]
