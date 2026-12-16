@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [余烬与潮声](projects/last-light/) | [海岸篝火参考图](projects/last-light/source/1403e5353740138c4608f9b0c2c9d850.jpg) | [Blender 360° 场景](projects/last-light/final/LastLight-360.blend) |
 | [红豆 · 毛绒小章鱼](projects/red-bean/) | [玩偶参考图](projects/red-bean/source/918473f10cd988949f70994bd63ad138.jpg) | [Blender 工程](projects/red-bean/final/RedBean-Studio.blend) · [高清渲染图](projects/red-bean/final/RedBean.png) |
+| [夜航 · 静听](projects/nocturne/) | [原画](projects/nocturne/source/00-Original.jpg) · [头雕参考](projects/nocturne/source/Nocturne-Face-Sculpt-Study.png) | [Blender 工程](projects/nocturne/final/Nocturne.blend) · [全身](projects/nocturne/final/Nocturne.png) · [肖像](projects/nocturne/final/Nocturne-Portrait.png) |
 
 ## 添加作品
 
